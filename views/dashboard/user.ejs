@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>User Dashboard</title>
+
+</head>
+
+<body>
+
+    <h1>
+        User Dashboard
+    </h1>
+
+    <p>
+        Welcome <%= user.name %>
+    </p>
+
+    <form
+        action="/logout"
+        method="POST"
+    >
+
+        <button type="submit">
+            Logout
+        </button>
+
+    </form>
+
+</body>
+
+</html>
